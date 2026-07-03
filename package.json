@@ -1,0 +1,20 @@
+{
+  "name": "vite",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server --watch db.json",
+    "start": "concurrently \"npm run dev\" \"npm run server\""
+  },
+  "devDependencies": {
+    "vite": "^8.1.1"
+  },
+  "dependencies": {
+    "concurrently": "^10.0.3",
+    "json-server": "^1.0.0-beta.15"
+  }
+}
